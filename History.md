@@ -1,0 +1,2 @@
+# History of SIA
+SIA was originally named SIR which stood for Smart Intelligent Robot, SIA was meant to be an AI which the user could talk to. Later on in development, this was proven to be too tricky and was changed to an app with many functions to make the user's life easier. 
