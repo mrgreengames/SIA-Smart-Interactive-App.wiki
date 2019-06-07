@@ -1,2 +1,0 @@
-# History of SIA
-SIA was originally named SIR which stood for Smart Intelligent Robot, SIA was meant to be an AI which the user could talk to. Later on in development, this was proven to be too tricky and was changed to an app with many functions to make the user's life easier. SIA was an old project created in 2016 and was later discovered in 2018. The development of SIA began stripping the unimportant code but some still stands modified. 
